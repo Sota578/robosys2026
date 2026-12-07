@@ -9,7 +9,7 @@
 以下のコマンドを実行してリポジトリをクローンし、ディレクトリへ移動します。
 
 ```bash
-$ git clone [https://github.com/Sota578/robosys2026.git](https://github.com/Sota578/robosys2026.git)
+$ git clone https://github.com/Sota578/robosys2026.git
 $ cd robosys2026
 ```
 
